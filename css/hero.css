@@ -8,9 +8,13 @@
   text-align: center;
   color: #fff;
 }
-.btn {
+.btn-hero {
   letter-spacing: 0.04em;
   color: #fff;
   background-color: #4d5ae5;
   border: none;
+}
+.btn-hero:hover,
+.btn-hero:focus {
+  background: #404bbf;
 }
